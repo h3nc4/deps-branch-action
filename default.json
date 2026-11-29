@@ -5,5 +5,14 @@
   "rebaseWhen": "conflicted",
   "vulnerabilityAlerts": {
     "enabled": false
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Auto-merge lock file maintenance into deps",
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "addLabels": ["automerge"],
+      "automerge": true,
+      "platformAutomerge": true
+    }
+  ]
 }
