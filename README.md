@@ -52,7 +52,7 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
 ```
 
-Point Renovate at `deps` with the preset in this repository, which also stops Renovate rebasing on every merge into `deps` and turns off its vulnerability pull requests:
+Point Renovate at `deps` with the preset in this repository, which also stops Renovate rebasing on every merge into `deps`, turns off its vulnerability pull requests and auto-merges the pull requests that refresh lock files:
 
 ```json
 {
