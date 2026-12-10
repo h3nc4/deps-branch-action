@@ -3,9 +3,6 @@
   "extends": [
     "config:best-practices"
   ],
-  "reviewers": [
-    "h3nc4"
-  ],
   "assignAutomerge": true,
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
